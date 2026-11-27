@@ -1,600 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Media Tech — Automation, SaaS & Funnel Stack</title>
-  <meta name="description" content="A focused directory of high-leverage automation, core SaaS, and sales funnel tools for lean operators and digital builders." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@600;700;800&family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg-page: #F8F5EE;
-      --bg-surface: #FFFFFF;
-      --bg-muted: #EFE9DC;
-      --navy: #14304F;
-      --teal: #1B6F73;
-      --gold: #C9A24B;
-      --rust: #8F4C36;
-      --olive: #73803B;
-      --text-main: #14304F;
-      --text-muted: #4B5D70;
-      --border: #E2D9C8;
-      --shadow: 0 10px 28px rgba(20, 48, 79, 0.06);
-      --radius: 14px;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The SaaS, Automation &amp; Funnels Stack | Tools I Recommend</title>
+<meta name="description" content="A curated directory of SaaS tools, automation platforms and funnel builders. Filter by category or free plan.">
+<meta property="og:title" content="The SaaS, Automation &amp; Funnels Stack">
+<meta property="og:description" content="Curated SaaS tools, automation platforms and funnel builders.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧰</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EDF0F5; --panel:#FFFFFF; --ink:#0F1A2E; --muted:#56627A; --line:#D5DBE6;
+  --accent:#2447F5; --accent-ink:#FFFFFF; --free:#0E7A4F; --free-bg:#DDF3E8;
+  --head:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+/* header */
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{font:700 18px var(--head);text-decoration:none}
+.social{display:flex;gap:18px;font-size:15px}
+.social a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+.social a:hover{color:var(--ink);border-color:var(--ink)}
 
-    html {
-      scroll-behavior: smooth;
-    }
+/* hero */
+.hero{padding:44px 0 30px}
+h1{font:700 clamp(36px,7vw,64px)/1.02 var(--head);letter-spacing:-.025em;margin:0 0 18px;max-width:14em}
+.lede{font-size:18px;color:var(--muted);max-width:34em;margin:0}
 
-    body {
-      font-family: 'Open Sans', sans-serif;
-      background-color: var(--bg-page);
-      color: var(--text-main);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
+/* controls */
+.controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 12px;border-bottom:1px solid var(--line)}
+.search{width:100%;padding:13px 16px;font:inherit;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:thin}
+.chip{flex:none;font:500 14px var(--body);padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.opts{display:flex;justify-content:space-between;align-items:center;padding-top:10px;font-size:14px;color:var(--muted)}
+.opts label{display:flex;gap:8px;align-items:center;cursor:pointer}
 
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
+/* directory */
+.group{margin:34px 0 0}
+.group h2{font:700 22px var(--head);margin:0 0 4px}
+.group p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.list{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.row{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.logo{width:44px;height:44px;border-radius:10px;background:var(--ink);color:#fff;display:grid;place-items:center;font:700 20px var(--head)}
+.name{font:700 17px var(--head);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.free{font:500 12px var(--body);color:var(--free);background:var(--free-bg);padding:2px 8px;border-radius:999px}
+.desc{color:var(--muted);font-size:15px;margin-top:1px}
+.go{display:inline-block;background:var(--accent);color:var(--accent-ink);font:500 15px var(--body);padding:9px 16px;border-radius:8px;text-decoration:none;white-space:nowrap}
+.go:hover{background:#1A38D1}
+.empty{display:none;padding:40px 0;text-align:center;color:var(--muted)}
 
-    .container {
-      width: 100%;
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
+/* footer */
+.foot{margin:56px 0 0;padding:26px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.foot strong{color:var(--ink)}
 
-    /* Header */
-    header {
-      background-color: rgba(248, 245, 238, 0.95);
-      backdrop-filter: blur(8px);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 16px 0;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-family: 'League Spartan', sans-serif;
-      font-size: 1.45rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      color: var(--navy);
-    }
-
-    .brand-badge {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, var(--navy), var(--teal));
-      color: #FFFFFF;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.95rem;
-      font-weight: 700;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--text-muted);
-    }
-
-    .nav-links a:hover {
-      color: var(--teal);
-    }
-
-    /* Hero */
-    .hero {
-      padding: 60px 0 40px;
-      text-align: center;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      background-color: var(--bg-muted);
-      color: var(--teal);
-      border: 1px solid var(--border);
-      font-family: 'Montserrat', sans-serif;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 18px;
-    }
-
-    .hero h1 {
-      font-family: 'League Spartan', sans-serif;
-      font-size: clamp(2.1rem, 4.5vw, 3.25rem);
-      line-height: 1.12;
-      color: var(--navy);
-      max-width: 780px;
-      margin: 0 auto 16px;
-    }
-
-    .hero h1 span {
-      color: var(--teal);
-    }
-
-    .hero p {
-      font-size: 1.05rem;
-      color: var(--text-muted);
-      max-width: 640px;
-      margin: 0 auto 24px;
-    }
-
-    /* Filter Bar */
-    .controls {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 16px;
-      box-shadow: var(--shadow);
-      margin-bottom: 40px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .search-box {
-      flex: 1 1 250px;
-    }
-
-    .search-box input {
-      width: 100%;
-      padding: 10px 14px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      font-family: 'Open Sans', sans-serif;
-      font-size: 0.94rem;
-      color: var(--navy);
-      background-color: var(--bg-page);
-      outline: none;
-    }
-
-    .search-box input:focus {
-      border-color: var(--teal);
-      background-color: #FFFFFF;
-    }
-
-    .filter-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .filter-btn {
-      border: 1px solid var(--border);
-      background-color: var(--bg-page);
-      color: var(--navy);
-      font-family: 'Montserrat', sans-serif;
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 9px 14px;
-      border-radius: 9px;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-
-    .filter-btn:hover {
-      border-color: var(--teal);
-      color: var(--teal);
-    }
-
-    .filter-btn.active {
-      background-color: var(--navy);
-      color: #FFFFFF;
-      border-color: var(--navy);
-    }
-
-    /* Sections */
-    .category-section {
-      margin-bottom: 50px;
-    }
-
-    .section-header {
-      margin-bottom: 20px;
-      padding-bottom: 12px;
-      border-bottom: 2px solid var(--border);
-    }
-
-    .section-header h2 {
-      font-family: 'League Spartan', sans-serif;
-      font-size: 1.65rem;
-      color: var(--navy);
-    }
-
-    .section-header p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-    }
-
-    .tools-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-      gap: 20px;
-    }
-
-    .tool-card {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.18s ease, border-color 0.18s ease;
-    }
-
-    .tool-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--teal);
-    }
-
-    .card-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .tool-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-    }
-
-    .tool-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background-color: var(--navy);
-      color: #FFFFFF;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 0.95rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .tool-name {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: var(--navy);
-    }
-
-    .tool-tag {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background-color: var(--bg-muted);
-      color: var(--teal);
-      white-space: nowrap;
-    }
-
-    .tool-tag.gold {
-      background-color: rgba(201, 162, 75, 0.18);
-      color: #7D5E18;
-    }
-
-    .tool-tag.rust {
-      background-color: rgba(143, 76, 54, 0.14);
-      color: var(--rust);
-    }
-
-    .tool-tag.olive {
-      background-color: rgba(115, 128, 59, 0.15);
-      color: #4E5826;
-    }
-
-    .tool-desc {
-      font-size: 0.93rem;
-      color: var(--text-muted);
-      margin-bottom: 14px;
-    }
-
-    .tool-usecase {
-      font-size: 0.84rem;
-      color: var(--navy);
-      background-color: var(--bg-page);
-      border-left: 3px solid var(--gold);
-      padding: 8px 11px;
-      border-radius: 6px;
-      margin-bottom: 18px;
-    }
-
-    .card-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-    }
-
-    .pricing-note {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--text-muted);
-    }
-
-    .cta-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      background-color: var(--teal);
-      color: #FFFFFF;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 0.84rem;
-      font-weight: 700;
-      padding: 10px 16px;
-      border-radius: 9px;
-      transition: background-color 0.18s ease;
-    }
-
-    .cta-btn:hover {
-      background-color: var(--navy);
-    }
-
-    .empty-state {
-      display: none;
-      text-align: center;
-      background-color: var(--bg-surface);
-      border: 1px dashed var(--border);
-      border-radius: var(--radius);
-      padding: 36px 20px;
-      color: var(--text-muted);
-      margin-bottom: 40px;
-    }
-
-    /* Footer */
-    footer {
-      background-color: var(--navy);
-      color: #E6DFD3;
-      padding: 26px 0;
-      margin-top: 48px;
-      border-top: 3px solid var(--gold);
-      text-align: center;
-      font-size: 0.86rem;
-    }
-
-    @media (max-width: 720px) {
-      .nav-links {
-        display: none;
-      }
-      .hero {
-        padding: 42px 0 28px;
-      }
-    }
-  </style>
+@media (max-width:560px){
+  .row{grid-template-columns:44px 1fr;}
+  .go{grid-column:1 / -1;text-align:center}
+}
+</style>
 </head>
 <body>
+<div class="wrap">
 
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand">
-        <span class="brand-badge">MT</span>
-        <span>Media Tech Stack</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#automation">Automation</a>
-        <a href="#saas">Core SaaS</a>
-        <a href="#funnels">Funnels</a>
-      </nav>
-    </div>
+  <header class="top">
+    <a class="brand" href="#" id="brand">Your Name</a>
+    <nav class="social" aria-label="Social profiles">
+      <a href="https://x.com/YOUR_HANDLE" rel="noopener">X (Twitter)</a>
+      <a href="https://www.linkedin.com/in/YOUR_PROFILE" rel="noopener">LinkedIn</a>
+    </nav>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="eyebrow">Focused Software Stack</div>
-      <h1>Essential <span>Automation, SaaS & Funnel</span> Tools</h1>
-      <p>
-        A streamlined directory of reliable automation engines, core SaaS infrastructure, and conversion funnels built for speed and scale.
-      </p>
-    </section>
+  <section class="hero">
+    <h1>The stack behind a one-person business.</h1>
+    <p class="lede">Every tool here is one I use or have tested for everyday SaaS, automation and funnels. Filter by category, or show only tools with a free plan.</p>
+  </section>
 
-    <section class="controls" aria-label="Filter tools">
-      <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Search tools by name or use case..." />
-      </div>
-      <div class="filter-tabs" id="filterTabs">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="automation">Automation</button>
-        <button class="filter-btn" data-filter="saas">Core SaaS</button>
-        <button class="filter-btn" data-filter="funnels">Funnels</button>
-      </div>
-    </section>
-
-    <div id="emptyState" class="empty-state">
-      No tools matched your search. Try another keyword or reset the filter.
+  <div class="controls">
+    <input class="search" id="q" type="search" placeholder="Search tools, e.g. forms, workflows, landing page" aria-label="Search tools">
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <div class="opts">
+      <label><input type="checkbox" id="freeOnly"> Free plan only</label>
+      <span id="count"></span>
     </div>
+  </div>
 
-    <div id="sectionsContainer"></div>
-  </main>
+  <main id="results"></main>
+  <p class="empty" id="empty">No tools match that search. Try a different word or clear the filters.</p>
 
-  <footer>
-    <div class="container">
-      &copy; <span id="year"></span> Media Tech. All rights reserved.
-    </div>
+  <footer class="foot">
+    <p><strong>Disclosure:</strong> Some links on this page are affiliate links. If you sign up through them I may earn a commission at no extra cost to you. I only list tools I would use myself. Plans and pricing change, so check each tool’s site for current details.</p>
   </footer>
+</div>
 
-  <script>
-    /**
-     * EDIT YOUR TOOLS & LINKS HERE
-     * Replace each "url" value with your partner/referral link.
-     * Add new tools by copying any object inside a category's "tools" array.
-     */
-    const STACK_DATA = [
-      {
-        id: "automation",
-        title: "Workflow Automation & APIs",
-        subtitle: "Connect apps, webhooks, AI models, and multi-step pipelines.",
-        tools: [
-          {
-            name: "Make",
-            initials: "MK",
-            badge: "Visual Automation",
-            badgeStyle: "",
-            description: "Visual scenario builder for connecting APIs, webhooks, spreadsheets, and automated publishing flows.",
-            useCase: "Best for multi-step API workflows, scheduled pipelines, and JSON data routing.",
-            pricing: "Free plan (1,000 ops)",
-            url: "#YOUR-MAKE-LINK"
-          },
-          {
-            name: "n8n",
-            initials: "N8",
-            badge: "AI Agents & Workflows",
-            badgeStyle: "olive",
-            description: "Flexible workflow automation with native AI agent nodes, custom JavaScript, and self-hosting options.",
-            useCase: "Best for advanced AI agents, custom API orchestration, and high-volume tasks.",
-            pricing: "Cloud & self-hosted",
-            url: "#YOUR-N8N-LINK"
-          },
-          {
-            name: "Zapier",
-            initials: "ZP",
-            badge: "7,000+ Integrations",
-            badgeStyle: "gold",
-            description: "Fast plug-and-play automation bridge across thousands of SaaS, CRM, and e-commerce platforms.",
-            useCase: "Best for rapid trigger-action automations across mainstream business tools.",
-            pricing: "Free tier available",
-            url: "#YOUR-ZAPIER-LINK"
-          }
-        ]
-      },
-      {
-        id: "saas",
-        title: "Core Business SaaS",
-        subtitle: "High-leverage software infrastructure for operations, email, and commerce.",
-        tools: [
-          {
-            name: "MailerLite",
-            initials: "ML",
-            badge: "Email Automation",
-            badgeStyle: "",
-            description: "Clean email automation platform with visual subscriber journeys, forms, and API triggers.",
-            useCase: "Best for automated onboarding sequences, newsletters, and segmented campaigns.",
-            pricing: "Free up to 1,000 subs",
-            url: "#YOUR-MAILERLITE-LINK"
-          },
-          {
-            name: "Shopify",
-            initials: "SH",
-            badge: "Commerce Engine",
-            badgeStyle: "olive",
-            description: "Complete commerce infrastructure for digital downloads, physical products, and global checkouts.",
-            useCase: "Best for high-converting digital storefronts and automated order fulfillment.",
-            pricing: "Free trial available",
-            url: "#YOUR-SHOPIFY-LINK"
-          },
-          {
-            name: "Notion",
-            initials: "NT",
-            badge: "Ops & Knowledge Hub",
-            badgeStyle: "gold",
-            description: "Modular workspace for SOPs, content databases, project tracking, and API-connected dashboards.",
-            useCase: "Best for centralizing operational workflows and client/team documentation.",
-            pricing: "Free plan available",
-            url: "#YOUR-NOTION-LINK"
-          }
-        ]
-      },
-      {
-        id: "funnels",
-        title: "Sales Funnels & Conversion Pages",
-        subtitle: "Build high-converting landing pages, upsells, and checkout flows.",
-        tools: [
-          {
-            name: "ClickFunnels",
-            initials: "CF",
-            badge: "Sales Funnels",
-            badgeStyle: "rust",
-            description: "Conversion-focused funnel builder with one-click upsells, order bumps, and automated follow-ups.",
-            useCase: "Best for direct-response offers, lead capture funnels, and digital product bundles.",
-            pricing: "14-day free trial",
-            url: "#YOUR-CLICKFUNNELS-LINK"
-          },
-          {
-            name: "Systeme.io",
-            initials: "SY",
-            badge: "All-in-One Funnels",
-            badgeStyle: "",
-            description: "Unified funnel builder, email autoresponder, and digital product checkout in one lightweight platform.",
-            useCase: "Best for launching lean sales funnels and automated email sequences quickly.",
-            pricing: "Free plan available",
-            url: "#YOUR-SYSTEME-LINK"
-          },
-          {
-            name: "Framer",
-            initials: "FR",
-            badge: "High-Speed Landing Pages",
-            badgeStyle: "gold",
-            description: "Modern visual web builder engineered for ultra-fast landing pages, clean UI, and strong SEO.",
-            useCase: "Best for sleek SaaS landing pages, product showcases, and fast lead capture.",
-            pricing: "Free plan available",
-            url: "#YOUR-FRAMER-LINK"
-          }
-        ]
-      }
-    ];
+<script>
+/* ============ EDIT THIS SECTION ============
+   1. Replace "Your Name" in the HTML above and the social links.
+   2. For each tool, replace the url with your own affiliate link.
+   3. Set free:true only where a free plan exists. Delete or add rows freely.
+   Row format: [category, name, what it does, free plan?, your affiliate url]
+================================================ */
+const P = "https://YOUR-AFFILIATE-LINK";
 
-    const sectionsContainer = document.getElementById("sectionsContainer");
-    const searchInput = document.getElementById("searchInput");
-    const filterTabs = document.getElementById("filterTabs");
-    const emptyState = document.getElementById("emptyState");
-    document.getElementById("year").textContent = new Date().getFullYear();
+const CATEGORIES = {
+  "SaaS Tools": "Everyday software for organizing work, booking calls and collaborating.",
+  "Automation": "Connect your apps and remove repetitive work.",
+  "Funnels": "Launch landing pages, sites and checkout flows that convert."
+};
 
-    let activeCategory = "all";
+const TOOLS = [
+  ["SaaS Tools","Notion","Notes, docs and projects in one workspace.",true,P],
+  ["SaaS Tools","Airtable","Spreadsheet-style database for tracking anything.",true,P],
+  ["SaaS Tools","Calendly","Let clients book calls without the back-and-forth.",true,P],
+  ["SaaS Tools","Loom","Record quick screen videos to explain or demo.",true,P],
+  ["SaaS Tools","Tally","Free forms and surveys with a clean builder.",true,P],
 
-    function renderStack() {
-      const query = searchInput.value.trim().toLowerCase();
-      sectionsContainer.innerHTML = "";
-      let totalVisibleTools = 0;
+  ["Automation","Zapier","Connect thousands of apps with no code.",true,P],
+  ["Automation","Make","Visual builder for multi-step workflows and data routing.",true,P],
+  ["Automation","n8n","Flexible automation you can self-host or run in the cloud.",true,P],
 
-      STACK_DATA.forEach((category) => {
-        if (activeCategory !== "all" && activeCategory !== category.id) {
-          return;
-        }
+  ["Funnels","Systeme.io","Funnels, email, courses and checkout in one platform.",true,P],
+  ["Funnels","Framer","Design and publish polished sites visually.",true,P],
+  ["Funnels","Carrd","One-page sites and link pages in minutes.",true,P]
+];
 
-        const filteredTools = category.tools.filter((tool) => {
-          if (!query) return true;
-          return (
+/* ============ RENDERING (no need to edit) ============ */
+const $ = id => document.getElementById(id);
+let activeCat = "All";
+
+function chips(){
+  const names = ["All", ...Object.keys(CATEGORIES)];
+  $("chips").innerHTML = names.map(n =>
+    `<button type="button" class="chip" data-cat="${n}" aria-pressed="${n===activeCat}">${n}</button>`).join("");
+}
+
+function render(){
+  const q = $("q").value.trim().toLowerCase();
+  const free = $("freeOnly").checked;
+  let shown = 0, html = "";
+  for (const cat of Object.keys(CATEGORIES)){
+    if (activeCat !== "All" && activeCat !== cat) continue;
+    const rows = TOOLS.filter(t => t[0]===cat && (!free || t[3]) &&
+      (!q || (t[1]+" "+t[2]+" "+cat).toLowerCase().includes(q)));
+    if (!rows.length) continue;
+    shown += rows.length;
+    html += `<section class="group" aria-labelledby="h-${cat.replace(/\W/g,"")}">
+      <h2 id="h-${cat.replace(/\W/g,"")}">${cat}</h2><p>${CATEGORIES[cat]}</p><div class="list">` +
+      rows.map(t => `<div class="row">
+        <div class="logo" aria-hidden="true">${t[1][0]}</div>
+        <div><div class="name">${t[1]}${t[3] ? '<span class="free">Free plan</span>' : ''}</div>
+        <div class="desc">${t[2]}</div></div>
+        <a class="go" href="${t[4]}" target="_blank" rel="sponsored noopener">Try ${t[1]}</a>
+      </div>`).join("") + `</div></section>`;
+  }
+  $("results").innerHTML = html;
+  $("empty").style.display = shown ? "none" : "block";
+  $("count").textContent = shown + (shown===1 ? " tool" : " tools");
+}
+
+$("chips").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  activeCat = b.dataset.cat; chips(); render();
+});
+$("q").addEventListener("input", render);
+$("freeOnly").addEventListener("change", render);
+chips(); render();
+</script>
+</body>
+</html>
